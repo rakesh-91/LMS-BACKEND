@@ -1,0 +1,6 @@
+# Ignore secrets
+src/main/resources/application.properties
+
+# Ignore build files
+target/
+*.jar
